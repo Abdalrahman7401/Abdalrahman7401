@@ -59,13 +59,6 @@ Currently learning React.js and exploring modern frontend development.
 Planning to explore Laravel and expand my backend development skills.
 
 
-### 📚 Currently Learning & Improving
-
-- React.js – Building modern and interactive user interfaces.
-- Django – Exploring Python full-stack development.
-- Express.js – Developing backend applications with Node.js.
-- Software Development – Improving problem-solving and programming fundamentals.
-
 ---
 
 ### 📊 GitHub Statistics
